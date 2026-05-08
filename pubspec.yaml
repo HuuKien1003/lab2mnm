@@ -1,0 +1,31 @@
+name: lab2mnm
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # Thêm các thư viện yêu cầu cho Lab 3
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  math_expressions: ^2.4.0
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Thêm thư viện mockito để viết test
+  mockito: ^5.4.4
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
